@@ -57,7 +57,7 @@ IC卡全称「Integrated Circuit Card」，即「集成电路卡」，带存储�
 
 🍌 🍌 其实这些卡还可以分为接触式与非接触式（感应式），区别在于是否露出金属触点，如下图：
 
-<p><img src="images/06-contact-vs-contactless-card.jpg" alt="" width="517"></p>
+<p><img src="images/06-contact-vs-contactless-card.jpg" alt="" width="620"></p>
 
 🍎 🍎 对于非接触卡，内部环卡一周有金属线圈，如果卡断了，就无法读卡了。但像银行卡，兼具芯片与线圈，粘起来还是可以用ATM来取钱的，只是无法刷卡付款。
 
@@ -67,7 +67,7 @@ IC卡全称「Integrated Circuit Card」，即「集成电路卡」，带存储�
 
 标准 Mifare 1 卡的 EEPROM 被划分为 16 个扇区（Sectors），其中每个扇区由 4 个数据块（Blocks）组成，每个数据拥有 16 个字节（Bytes）：
 
-<p><img src="images/09-1k-card-memory-layout.jpg" alt="" width="462"></p>
+<p><img src="images/09-1k-card-memory-layout.jpg" alt="" width="600"></p>
 
 这里只介绍与我们复制门禁相关的0扇区，其中存放着卡号与厂商信息，卡号异或值可以通过前8位卡号计算得到：
 
@@ -95,7 +95,7 @@ IC卡全称「Integrated Circuit Card」，即「集成电路卡」，带存储�
 
 （ 🔥 🔥 🔥 端口不清楚的可以在「设备管理器」中查看：）
 
-<p><img src="images/15-com-port-device-manager.png" alt="" width="262"></p>
+<p><img src="images/15-com-port-device-manager.png" alt="" width="460"></p>
 
 读得数据后将CUID卡贴或者水滴卡放置于NFC感应区，「一键写卡」就行了，没有任何难度。
 
@@ -139,11 +139,11 @@ IC卡全称「Integrated Circuit Card」，即「集成电路卡」，带存储�
 
 1️⃣ 用小米手环模拟CUID卡中的数据，也就是将CUID白卡作为一个「中转/空壳」，避免手环自身出于 “安全” 原因 只提供模拟非加密门禁卡的功能（就是全卡都是默认密码FFFFFFFF） ，实现手环刷门禁。
 
-<p><img src="images/23-band-with-card-demo.jpg" alt="" width="499"></p>
+<p><img src="images/23-band-with-card-demo.jpg" alt="" width="540"></p>
 
 2️⃣ 利用NFC戒指实现刷门禁、刷电梯，类似原理，如图：
 
-<p><img src="images/24-nfc-ring-demo.jpg" alt="" width="499"></p>
+<p><img src="images/24-nfc-ring-demo.jpg" alt="" width="540"></p>
 
 ## 五、扩展阅读
 
@@ -165,10 +165,10 @@ IC卡全称「Integrated Circuit Card」，即「集成电路卡」，带存储�
 
 参考链接：
 
-[RFID第一期——各种IC卡和ID卡详解](https://www.bilibili.com/read/cv25025721/) 
-[门禁卡有什么可折腾的 - 到手机、卡包、手环](https://sspai.com/post/70462) 
-[IC卡、ID卡、CPU卡、RFID和NFC的区别](https://blog.nnwk.net/article/1) 
-[NFC、 RFID还有 IC、 ID卡这些都是什么（科普向）中](https://www.coolapk.com/feed/17706833) 
-[CPU模拟卡简单介绍](http://pm3.echo.cool/index.php/2019/03/23/cpu%E6%A8%A1%E6%8B%9F%E5%8D%A1%E7%AE%80%E5%8D%95%E4%BB%8B%E7%BB%8D/) 
-[\[原创\]记一次分析CPU卡的经过](https://bbs.kanxue.com/thread-254789.htm) 
+[RFID第一期——各种IC卡和ID卡详解](https://www.bilibili.com/read/cv25025721/)<br>
+[门禁卡有什么可折腾的 - 到手机、卡包、手环](https://sspai.com/post/70462)<br>
+[IC卡、ID卡、CPU卡、RFID和NFC的区别](https://blog.nnwk.net/article/1)<br>
+[NFC、 RFID还有 IC、 ID卡这些都是什么（科普向）中](https://www.coolapk.com/feed/17706833)<br>
+[CPU模拟卡简单介绍](http://pm3.echo.cool/index.php/2019/03/23/cpu%E6%A8%A1%E6%8B%9F%E5%8D%A1%E7%AE%80%E5%8D%95%E4%BB%8B%E7%BB%8D/)<br>
+[\[原创\]记一次分析CPU卡的经过](https://bbs.kanxue.com/thread-254789.htm)<br>
 [如何只用手机将饭卡/水卡等卡片模拟进手环/手机呢](https://www.coolapk.com/feed/17688612)
