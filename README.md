@@ -1,9 +1,9 @@
 # 校园门禁卡复刻实践：IC/NFC 卡、Mifare 扇区与读写卡
 
 > [!CAUTION]
-> **✍️ 郑重声明：本文完全由真人手敲写作，未使用任何 AI 生成，所有资料/图片的搜集、整理工作均为亲力亲为。**
+> **🚨 郑重声明：本文完全由真人手敲写作，未使用任何 AI 生成，所有资料/图片的搜集、整理工作均为亲力亲为。**
 
-> **📌 本文原载于 LINUX DO 论坛：[<img src="images/external-link.svg" width="14" height="14" alt="" align="absmiddle"> 《记一次破解校园门禁的经验和所学》](https://linux.do/t/topic/216481)。出于灾备存档需要，现备份于本仓库。本人系原文作者 @<!-- -->JUMP，欢迎转载与二次创作，请注明作者及原文出处。**
+> ✍️ 本文原载于 LINUX DO 论坛：[<img src="images/external-link.svg" width="14" height="14" alt="" align="absmiddle"> 《记一次破解校园门禁的经验和所学》](https://linux.do/t/topic/216481)。出于灾备存档需要，现备份于本仓库。本人系原文作者 @<!-- -->JUMP，欢迎转载与二次创作，请注明作者及原文出处。
 
 <p><img src="images/linuxdo-stats-widget.svg" width="636" height="40" alt="LINUX DO 论坛数据（截止至 2026.12）：浏览 5,442，点赞 469，评论 154，142 人参与"></p>
 
