@@ -1,0 +1,42 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 636 40" width="636" height="40" role="img" aria-label="LINUX DO 论坛数据（截止至 2026.12）：浏览 5,442，点赞 469，评论 154，142 人参与">
+  <defs>
+    <clipPath id="mark"><circle cx="27" cy="20" r="12.2"/></clipPath>
+  </defs>
+  <rect x="0.5" y="0.5" width="635" height="39" rx="9" fill="#f6f8fa" stroke="#d0d7de"/>
+  <g>
+    <circle cx="27" cy="20" r="13" fill="#f0f0f0"/>
+    <g clip-path="url(#mark)">
+      <rect x="14" y="7" width="26" height="8" fill="#1c1c1e"/>
+      <rect x="14" y="14.6" width="26" height="11.4" fill="#f0f0f0"/>
+      <rect x="14" y="25.6" width="26" height="8" fill="#ffb003"/>
+    </g>
+  </g>
+  <text x="46" y="25" font-family="-apple-system,BlinkMacSystemFont,'Segoe UI','Microsoft YaHei',sans-serif" font-size="13.5" font-weight="600" fill="#57606a">截止至 2026.12</text>
+  <line x1="154" y1="11" x2="154" y2="29" stroke="#d0d7de" stroke-width="1"/>
+  <g transform="translate(169,11) scale(0.9)">
+    <path d="M2.5 10S6 4.8 10 4.8 17.5 10 17.5 10 14 15.2 10 15.2 2.5 10 2.5 10Z" fill="none" stroke="#0969da" stroke-width="1.7" stroke-linejoin="round"/>
+    <circle cx="10" cy="10" r="2.3" fill="#0969da"/>
+  </g>
+  <text x="194" y="25.5" font-family="-apple-system,BlinkMacSystemFont,'Segoe UI','Microsoft YaHei',sans-serif" font-size="15" font-weight="700" fill="#0969da">5,442</text>
+  <text x="240" y="25.2" font-family="-apple-system,BlinkMacSystemFont,'Segoe UI','Microsoft YaHei',sans-serif" font-size="13.5" fill="#57606a">浏览</text>
+  <line x1="281" y1="11" x2="281" y2="29" stroke="#d0d7de" stroke-width="1"/>
+  <g transform="translate(295,11) scale(0.9)">
+    <path d="M10 16.6C10 16.6 3.2 12.4 3.2 7.7A3.4 3.4 0 0 1 10 6.1a3.4 3.4 0 0 1 6.8 1.6c0 4.7-6.8 8.9-6.8 8.9Z" fill="#cf222e"/>
+  </g>
+  <text x="319" y="25.5" font-family="-apple-system,BlinkMacSystemFont,'Segoe UI','Microsoft YaHei',sans-serif" font-size="15" font-weight="700" fill="#cf222e">469</text>
+  <text x="351" y="25.2" font-family="-apple-system,BlinkMacSystemFont,'Segoe UI','Microsoft YaHei',sans-serif" font-size="13.5" fill="#57606a">点赞</text>
+  <line x1="391" y1="11" x2="391" y2="29" stroke="#d0d7de" stroke-width="1"/>
+  <g transform="translate(405,11) scale(0.9)">
+    <path d="M3 4.5h14A1.5 1.5 0 0 1 18.5 6v7.4a1.5 1.5 0 0 1-1.5 1.5H9.5L5.5 17v-2.1H3a1.5 1.5 0 0 1-1.5-1.5V6A1.5 1.5 0 0 1 3 4.5Z" fill="none" stroke="#1a7f37" stroke-width="1.6" stroke-linejoin="round"/>
+    <circle cx="6.5" cy="10" r="1" fill="#1a7f37"/><circle cx="10" cy="10" r="1" fill="#1a7f37"/><circle cx="13.5" cy="10" r="1" fill="#1a7f37"/>
+  </g>
+  <text x="429" y="25.5" font-family="-apple-system,BlinkMacSystemFont,'Segoe UI','Microsoft YaHei',sans-serif" font-size="15" font-weight="700" fill="#1a7f37">154</text>
+  <text x="461" y="25.2" font-family="-apple-system,BlinkMacSystemFont,'Segoe UI','Microsoft YaHei',sans-serif" font-size="13.5" fill="#57606a">评论</text>
+  <line x1="503" y1="11" x2="503" y2="29" stroke="#d0d7de" stroke-width="1"/>
+  <g transform="translate(517,11) scale(0.9)">
+    <circle cx="10" cy="6.6" r="3.1" fill="none" stroke="#8250df" stroke-width="1.7"/>
+    <path d="M3.6 17.2c0-3.6 2.7-5.9 6.4-5.9s6.4 2.3 6.4 5.9" fill="none" stroke="#8250df" stroke-width="1.7" stroke-linecap="round"/>
+  </g>
+  <text x="541" y="25.5" font-family="-apple-system,BlinkMacSystemFont,'Segoe UI','Microsoft YaHei',sans-serif" font-size="15" font-weight="700" fill="#8250df">142</text>
+  <text x="573" y="25.2" font-family="-apple-system,BlinkMacSystemFont,'Segoe UI','Microsoft YaHei',sans-serif" font-size="13.5" fill="#57606a">人参与</text>
+</svg>
