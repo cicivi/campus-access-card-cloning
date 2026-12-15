@@ -1,7 +1,7 @@
 # 记一次破解校园门禁的经验和所学
 
 > [!CAUTION]
-> **✍️ 郑重声明：本文完全由真人手敲写作，未采用任何 AI 辅助，所有资料/图片的搜集、整理工作均为亲力亲为。**
+> **✍️ 郑重声明：本文完全由真人手敲写作，未使用任何 AI 生成，所有资料/图片的搜集、整理工作均为亲力亲为。**
 
 > 作者：JUMP ｜ 原帖：[linux.do/t/topic/216481](https://linux.do/t/topic/216481)
 
@@ -33,7 +33,7 @@ IC卡全称「Integrated Circuit Card」，即「集成电路卡」，带存储�
 
 🚀 🚀 🚀 判断是M0卡还是M1卡，可以通过SAK值。
 
-<p><img src="images/05-sak-value-reference.png" alt="" width="690"></p>
+<p><img src="images/05-sak-value-reference.png" alt="" width="520"></p>
 
 3️⃣ CPU卡：顾名思义，内置微处理器和随机数发生器，搭载COS片上操作系统，广泛用于金融领域，比如常见的银行卡。同时随着M1卡漏洞层出不穷，CPU卡也会逐步取代成为未来。对于咱们来说不算得好消息，因为破解CPU卡犹如天方夜谭，顶多通过复制UID到手环或者白卡里面，使用部分门禁功能。
 
@@ -89,7 +89,7 @@ IC卡全称「Integrated Circuit Card」，即「集成电路卡」，带存储�
 
 准备的硬件有 Type-C 数据线、电脑、手机、PCR532 或者 PM3（Proxmark3）等读卡器设备，这些在 PDD 或者某宝搜索关键词就可以购得，花样繁多，选个便宜的即可，当然有需求也可以上变色龙、熊猫PN2这些高级货。
 
-<p><img src="images/12-reader-shopping-listing.jpg" alt="" height="400"> <img src="images/13-reader-device-comparison.jpg" alt="" height="400"></p>
+<p><img src="images/12-reader-shopping-listing.jpg" alt="" height="425"> <img src="images/13-reader-device-comparison.jpg" alt="" height="425"></p>
 
 这里楼主以 PCR532 配套软件（[下载地址](https://www.rfidfans.com/thread/9)）为例，将读卡器连接到笔记本后，打开软件➡️选择端口➡️安装驱动➡️开始解卡。
 
@@ -133,7 +133,7 @@ IC卡全称「Integrated Circuit Card」，即「集成电路卡」，带存储�
 
 > 于是楼主做了一些变通，使用CUID卡贴附在手机背面，也算取巧了。。。 🥴
 
-<p><img src="images/22-card-sticker-listing.jpg" alt="" width="240"></p>
+<p><img src="images/22-card-sticker-listing.jpg" alt="" width="290"></p>
 
 > 🤑 🤑 🤑 CUID卡贴一张成本也就在 ¥1.5 ~ 2.0 之间，支持定制图案，效果也不错。建议尽量选直径大一些的，线圈越大识别灵敏度越高。
 
