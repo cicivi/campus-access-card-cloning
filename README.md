@@ -11,9 +11,7 @@
 
 目前我们接触到的门禁卡、电梯卡、水卡等等，基本上可以分为两大类，ID卡与IC卡。
 
-<p align="center">
-  <img src="images/01-nfc-tag-scan.jpg" alt="" width="48%"> <img src="images/02-contactless-entry-demo.jpg" alt="" width="48%">
-</p>
+<p><img src="images/01-nfc-tag-scan.jpg" alt="" height="290"> <img src="images/02-contactless-entry-demo.jpg" alt="" height="290"></p>
 
 ## ID卡与IC卡的区别
 
@@ -23,9 +21,7 @@ IC卡全称「Integrated Circuit Card」，即「集成电路卡」，带存储�
 
 ## 如何分辨ID卡与IC卡
 
-<p align="center">
-  <img src="images/03-card-type-identification-part1.jpg" alt="" width="40%"> <img src="images/04-card-type-identification-part2.jpg" alt="" width="40%">
-</p>
+<p><img src="images/03-card-type-identification-part1.jpg" alt="" height="460"> <img src="images/04-card-type-identification-part2.jpg" alt="" height="460"></p>
 
 ## IC卡主要类型
 
@@ -35,7 +31,7 @@ IC卡全称「Integrated Circuit Card」，即「集成电路卡」，带存储�
 
 🚀 🚀 🚀 判断是M0卡还是M1卡，可以通过SAK值。
 
-<p align="center"><img src="images/05-sak-value-reference.png" alt="" width="45%"></p>
+<p><img src="images/05-sak-value-reference.png" alt="" width="690"></p>
 
 3️⃣ CPU卡：顾名思义，内置微处理器和随机数发生器，搭载COS片上操作系统，广泛用于金融领域，比如常见的银行卡。同时随着M1卡漏洞层出不穷，CPU卡也会逐步取代成为未来。对于咱们来说不算得好消息，因为破解CPU卡犹如天方夜谭，顶多通过复制UID到手环或者白卡里面，使用部分门禁功能。
 
@@ -61,23 +57,21 @@ IC卡全称「Integrated Circuit Card」，即「集成电路卡」，带存储�
 
 🍌 🍌 其实这些卡还可以分为接触式与非接触式（感应式），区别在于是否露出金属触点，如下图：
 
-<p align="center"><img src="images/06-contact-vs-contactless-card.jpg" alt="" width="45%"></p>
+<p><img src="images/06-contact-vs-contactless-card.jpg" alt="" width="517"></p>
 
 🍎 🍎 对于非接触卡，内部环卡一周有金属线圈，如果卡断了，就无法读卡了。但像银行卡，兼具芯片与线圈，粘起来还是可以用ATM来取钱的，只是无法刷卡付款。
 
-<p align="center">
-  <img src="images/07-contactless-card-antenna-layout.jpg" alt="" width="48%"> <img src="images/08-chip-card-damage-demo.jpg" alt="" width="48%">
-</p>
+<p><img src="images/07-contactless-card-antenna-layout.jpg" alt="" height="275"> <img src="images/08-chip-card-damage-demo.jpg" alt="" height="275"></p>
 
 ## IC卡破解的原理
 
 标准 Mifare 1 卡的 EEPROM 被划分为 16 个扇区（Sectors），其中每个扇区由 4 个数据块（Blocks）组成，每个数据拥有 16 个字节（Bytes）：
 
-<p align="center"><img src="images/09-1k-card-memory-layout.jpg" alt="" width="65%"></p>
+<p><img src="images/09-1k-card-memory-layout.jpg" alt="" width="462"></p>
 
 这里只介绍与我们复制门禁相关的0扇区，其中存放着卡号与厂商信息，卡号异或值可以通过前8位卡号计算得到：
 
-<p align="center"><img src="images/10-sector0-data-format-xor.png" alt="" width="65%"></p>
+<p><img src="images/10-sector0-data-format-xor.png" alt="" width="690"></p>
 
 所有扇区的第3块都存放两个密钥，keyA和keyB，默认值为12个F或0，转换为二进制为48个1或者0。中间为控制码，默认值为 FF078069 ，即只读取验证A密码，常见还有 08778F69，即A密码可见可读，B密码不可见可写。对于M1卡的读写都需要A密码或B密码。于M1卡的结构及读取权限特点，M1卡又可以分为**非加密**、**半加密**、**全加密**三种类型。不过这已经不重要了，M1卡的加密逻辑早已被公开，所以所有的M1加密卡都可以被破解。
 
@@ -87,41 +81,39 @@ IC卡全称「Integrated Circuit Card」，即「集成电路卡」，带存储�
 
 这里可以下载APP：***Mifare Classic Tool***，亦可用下文所提专业设备。如图，SAK值为28，属于CPU模拟卡，也是楼主所在学校一卡通的类型。这种卡有两个数据存储区，CPU区和M1区。SAK08则是普通M1卡；SAK20是纯CPU卡，无解 🤣 🤣。
 
-<p align="center"><img src="images/11-tag-info-scan.jpg" alt="" width="45%"></p>
+<p><img src="images/11-tag-info-scan.jpg" alt="" width="210"></p>
 
 ## 二、解卡内容
 
 准备的硬件有 Type-C 数据线、电脑、手机、PCR532 或者 PM3（Proxmark3）等读卡器设备，这些在 PDD 或者某宝搜索关键词就可以购得，花样繁多，选个便宜的即可，当然有需求也可以上变色龙、熊猫PN2这些高级货。
 
-<p align="center">
-  <img src="images/12-reader-shopping-listing.jpg" alt="" width="48%"> <img src="images/13-reader-device-comparison.jpg" alt="" width="48%">
-</p>
+<p><img src="images/12-reader-shopping-listing.jpg" alt="" height="300"> <img src="images/13-reader-device-comparison.jpg" alt="" height="300"></p>
 
 这里楼主以 PCR532 配套软件（[下载地址](https://www.rfidfans.com/thread/9)）为例，将读卡器连接到笔记本后，打开软件➡️选择端口➡️安装驱动➡️开始解卡。
 
-<p align="center"><img src="images/14-desktop-software-interface.png" alt="" width="65%"></p>
+<p><img src="images/14-desktop-software-interface.png" alt="" width="690"></p>
 
 （ 🔥 🔥 🔥 端口不清楚的可以在「设备管理器」中查看：）
 
-<p align="center"><img src="images/15-com-port-device-manager.png" alt="" width="45%"></p>
+<p><img src="images/15-com-port-device-manager.png" alt="" width="262"></p>
 
 读得数据后将CUID卡贴或者水滴卡放置于NFC感应区，「一键写卡」就行了，没有任何难度。
 
-<p align="center"><img src="images/16-card-writing-setup.jpg" alt="" width="45%"></p>
+<p><img src="images/16-card-writing-setup.jpg" alt="" width="210"></p>
 
 ## 在手机端的操作（借用酷友的图）：
 
 > 首先安装并且打开PCR532软件，然后手机连接PCR532设备，连接顺序是手机插OTG转接头，然后通过数据线连接到PCR532设备，第一次连接会提示认证设备，认证后，软件会发现设备，点击选择设备连接，连接成功来到功能界面。
 
-<p align="center"><img src="images/17-phone-otg-connection.jpg" alt="" width="45%"></p>
+<p><img src="images/17-phone-otg-connection.jpg" alt="" width="280"></p>
 
 > 点击“一键读写”功能后，会弹出这个窗口“OTG转串口”，点击弹出的窗口，这里提示设备“初始化成功”就表示连接成功，设备可以正常使用。
 
-<p align="center"><img src="images/18-dump-filename-prompt.jpg" alt="" width="45%"></p>
+<p><img src="images/18-dump-filename-prompt.jpg" alt="" width="280"></p>
 
 > 点击之后，它会询问“是否编辑数据”，因为我是直接复制门禁卡，所以不需要编辑，点击“否”，接下来把cuid卡换上去，点击“一键写卡”功能。
 
-<p align="center"><img src="images/19-dump-complete-screen.jpg" alt="" width="45%"></p>
+<p><img src="images/19-dump-complete-screen.jpg" alt="" width="280"></p>
 
 > 最后提示“64 of 64”，“-----结束-----”就代表写卡完成，卡片已经复制好了。
 
@@ -129,17 +121,17 @@ IC卡全称「Integrated Circuit Card」，即「集成电路卡」，带存储�
 
 读到这里，大家可能会问，楼主的宿舍门锁只检查0扇区，为什么不直接用手机自带NFC呢？确实，室友的华为、VIVO机型都可以直接复制，但小米不行。原因在于0区块后16位的厂商码，一般门禁系统不校验这里，但是楼主学校恰恰加了这么一道坎。 😤 😤 😤
 
-<p align="center"><img src="images/20-sector0-data-notes.jpg" alt="" width="65%"></p>
+<p><img src="images/20-sector0-data-notes.jpg" alt="" width="690"></p>
 
 通过Google查阅，也有前人遇到相同问题，以下来自 V2EX 的解释:
 
-<p align="center"><img src="images/21-forum-discussion-screenshot.png" alt="" width="45%"></p>
+<p><img src="images/21-forum-discussion-screenshot.png" alt="" width="690"></p>
 
 也看到有说最新的小米14已经支持写入厂商代码，做到完美复制，但是楼主木有。。。
 
 > 于是楼主做了一些变通，使用CUID卡贴附在手机背面，也算取巧了。。。 🥴
 
-<p align="center"><img src="images/22-card-sticker-listing.jpg" alt="" width="45%"></p>
+<p><img src="images/22-card-sticker-listing.jpg" alt="" width="208"></p>
 
 > 🤩 🤩 🤩 CUID卡贴一张成本也就在 ¥1.5 ~ 2.0 之间，支持定制图案，效果也不错。建议尽量选直径大一些的，线圈越大识别灵敏度越高。
 
@@ -147,11 +139,11 @@ IC卡全称「Integrated Circuit Card」，即「集成电路卡」，带存储�
 
 1️⃣ 用小米手环模拟CUID卡中的数据，也就是将CUID白卡作为一个「中转/空壳」，避免手环自身出于 “安全” 原因 只提供模拟非加密门禁卡的功能（就是全卡都是默认密码FFFFFFFF） ，实现手环刷门禁。
 
-<p align="center"><img src="images/23-band-with-card-demo.jpg" alt="" width="45%"></p>
+<p><img src="images/23-band-with-card-demo.jpg" alt="" width="499"></p>
 
 2️⃣ 利用NFC戒指实现刷门禁、刷电梯，类似原理，如图：
 
-<p align="center"><img src="images/24-nfc-ring-demo.jpg" alt="" width="45%"></p>
+<p><img src="images/24-nfc-ring-demo.jpg" alt="" width="499"></p>
 
 ## 五、扩展阅读
 
