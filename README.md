@@ -91,7 +91,7 @@ IC卡全称「Integrated Circuit Card」，即「集成电路卡」，带存储�
 
 <p><img src="images/12-reader-shopping-listing.jpg" alt="" height="425"> <img src="images/13-reader-device-comparison.jpg" alt="" height="425"></p>
 
-这里楼主以 PCR532 配套软件（[下载地址](https://www.rfidfans.com/thread/9)）为例，将读卡器连接到笔记本后，打开软件➡️选择端口➡️安装驱动➡️开始解卡。
+这里楼主以 PCR532 配套软件（[<img src="images/external-link.svg" width="14" height="14" alt="" align="absmiddle"> 下载地址](https://www.rfidfans.com/thread/9)）为例，将读卡器连接到笔记本后，打开软件➡️选择端口➡️安装驱动➡️开始解卡。
 
 <p><img src="images/14-desktop-software-interface.png" alt="" width="690"></p>
 
@@ -155,11 +155,11 @@ IC卡全称「Integrated Circuit Card」，即「集成电路卡」，带存储�
 
 2️⃣ 门禁卡延期、破解电梯卡滚动码、改楼层号等：
 
-[梯控、IC卡滚动码防复制原理和破解](https://nfctool.cn/4465/elementor-4465)
+[<img src="images/external-link.svg" width="14" height="14" alt="" align="absmiddle"> 梯控、IC卡滚动码防复制原理和破解](https://nfctool.cn/4465/elementor-4465)
 
-[滚动码的破解方法](https://www.cnblogs.com/strengthen/p/16083954.html)
+[<img src="images/external-link.svg" width="14" height="14" alt="" align="absmiddle"> 滚动码的破解方法](https://www.cnblogs.com/strengthen/p/16083954.html)
 
-> **指路该领域的某专业论坛，[52梯控论坛](https://52tikong.com/) 👏 👏 👏**
+> **指路该领域的某专业论坛，[<img src="images/external-link.svg" width="14" height="14" alt="" align="absmiddle"> 52梯控论坛](https://52tikong.com/) 👏 👏 👏**
 
 ## 结束语
 
@@ -167,10 +167,10 @@ IC卡全称「Integrated Circuit Card」，即「集成电路卡」，带存储�
 
 参考链接：
 
-[RFID第一期——各种IC卡和ID卡详解](https://www.bilibili.com/read/cv25025721/)<br>
-[门禁卡有什么可折腾的 - 到手机、卡包、手环](https://sspai.com/post/70462)<br>
-[IC卡、ID卡、CPU卡、RFID和NFC的区别](https://blog.nnwk.net/article/1)<br>
-[NFC、 RFID还有 IC、 ID卡这些都是什么（科普向）中](https://www.coolapk.com/feed/17706833)<br>
-[CPU模拟卡简单介绍](http://pm3.echo.cool/index.php/2019/03/23/cpu%E6%A8%A1%E6%8B%9F%E5%8D%A1%E7%AE%80%E5%8D%95%E4%BB%8B%E7%BB%8D/)<br>
-[\[原创\]记一次分析CPU卡的经过](https://bbs.kanxue.com/thread-254789.htm)<br>
-[如何只用手机将饭卡/水卡等卡片模拟进手环/手机呢](https://www.coolapk.com/feed/17688612)
+[<img src="images/external-link.svg" width="14" height="14" alt="" align="absmiddle"> RFID第一期——各种IC卡和ID卡详解](https://www.bilibili.com/read/cv25025721/)<br>
+[<img src="images/external-link.svg" width="14" height="14" alt="" align="absmiddle"> 门禁卡有什么可折腾的 - 到手机、卡包、手环](https://sspai.com/post/70462)<br>
+[<img src="images/external-link.svg" width="14" height="14" alt="" align="absmiddle"> IC卡、ID卡、CPU卡、RFID和NFC的区别](https://blog.nnwk.net/article/1)<br>
+[<img src="images/external-link.svg" width="14" height="14" alt="" align="absmiddle"> NFC、 RFID还有 IC、 ID卡这些都是什么（科普向）中](https://www.coolapk.com/feed/17706833)<br>
+[<img src="images/external-link.svg" width="14" height="14" alt="" align="absmiddle"> CPU模拟卡简单介绍](http://pm3.echo.cool/index.php/2019/03/23/cpu%E6%A8%A1%E6%8B%9F%E5%8D%A1%E7%AE%80%E5%8D%95%E4%BB%8B%E7%BB%8D/)<br>
+[<img src="images/external-link.svg" width="14" height="14" alt="" align="absmiddle"> \[原创\]记一次分析CPU卡的经过](https://bbs.kanxue.com/thread-254789.htm)<br>
+[<img src="images/external-link.svg" width="14" height="14" alt="" align="absmiddle"> 如何只用手机将饭卡/水卡等卡片模拟进手环/手机呢](https://www.coolapk.com/feed/17688612)
