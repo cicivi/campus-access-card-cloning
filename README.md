@@ -3,8 +3,7 @@
 > [!CAUTION]
 > **✍️ 郑重声明：本文完全由真人手敲写作，未采用任何 AI 辅助，所有资料/图片的搜集、整理工作均为亲力亲为。**
 
-> 作者：JUMP ｜ 原帖：[linux.do/t/topic/216481](https://linux.do/t/topic/216481)  
-> 本文采用 [CC BY-NC-SA 4.0](https://creativecommons.org/licenses/by-nc-sa/4.0/) 许可协议：转载请注明作者、原帖链接及相同许可，不得用于商业用途。
+> 作者：JUMP ｜ 原帖：[linux.do/t/topic/216481](https://linux.do/t/topic/216481)
 
 先介绍下背景，楼主是一名普通双非院校的大学生，有幸分宿舍分到全校档次较高的那几栋 🥳，有独立卫浴、上床下桌以及智能门锁。门锁是刷一卡通录入的，进出都需要刷卡，较为不便，于是便萌生了用手机模拟NFC的想法。
 
@@ -82,7 +81,7 @@ IC卡全称「Integrated Circuit Card」，即「集成电路卡」，带存储�
 
 ## 一、查卡类型
 
-这里可以下载APP：***Mifare Classic Tool***，亦可用下文所提专业设备。如图，SAK值为28，属于CPU模拟卡，也是楼主所在学校一卡通的类型。这种卡有两个数据存储区，CPU区和M1区。SAK08则是普通M1卡；SAK20是纯CPU卡，无解 🤣 🤣。
+这里可以下载APP：***Mifare Classic Tool***，亦可用下文所提专业设备。如图，SAK值为28，属于CPU模拟卡，也是楼主所在学校一卡通的类型。这种卡有两个数据存储区，CPU区和M1区。SAK08则是普通M1卡；SAK20是纯CPU卡，无解。
 
 <p><img src="images/11-tag-info-scan.jpg" alt="" width="210"></p>
 
@@ -90,7 +89,7 @@ IC卡全称「Integrated Circuit Card」，即「集成电路卡」，带存储�
 
 准备的硬件有 Type-C 数据线、电脑、手机、PCR532 或者 PM3（Proxmark3）等读卡器设备，这些在 PDD 或者某宝搜索关键词就可以购得，花样繁多，选个便宜的即可，当然有需求也可以上变色龙、熊猫PN2这些高级货。
 
-<p><img src="images/12-reader-shopping-listing.jpg" alt="" height="300"> <img src="images/13-reader-device-comparison.jpg" alt="" height="300"></p>
+<p><img src="images/12-reader-shopping-listing.jpg" alt="" height="400"> <img src="images/13-reader-device-comparison.jpg" alt="" height="400"></p>
 
 这里楼主以 PCR532 配套软件（[下载地址](https://www.rfidfans.com/thread/9)）为例，将读卡器连接到笔记本后，打开软件➡️选择端口➡️安装驱动➡️开始解卡。
 
@@ -108,15 +107,15 @@ IC卡全称「Integrated Circuit Card」，即「集成电路卡」，带存储�
 
 > 首先安装并且打开PCR532软件，然后手机连接PCR532设备，连接顺序是手机插OTG转接头，然后通过数据线连接到PCR532设备，第一次连接会提示认证设备，认证后，软件会发现设备，点击选择设备连接，连接成功来到功能界面。
 
-<p><img src="images/17-phone-otg-connection.jpg" alt="" width="280"></p>
+<p><img src="images/17-phone-otg-connection.jpg" alt="" width="340"></p>
 
 > 点击“一键读写”功能后，会弹出这个窗口“OTG转串口”，点击弹出的窗口，这里提示设备“初始化成功”就表示连接成功，设备可以正常使用。
 
-<p><img src="images/18-dump-filename-prompt.jpg" alt="" width="280"></p>
+<p><img src="images/18-dump-filename-prompt.jpg" alt="" width="340"></p>
 
 > 点击之后，它会询问“是否编辑数据”，因为我是直接复制门禁卡，所以不需要编辑，点击“否”，接下来把cuid卡换上去，点击“一键写卡”功能。
 
-<p><img src="images/19-dump-complete-screen.jpg" alt="" width="280"></p>
+<p><img src="images/19-dump-complete-screen.jpg" alt="" width="340"></p>
 
 > 最后提示“64 of 64”，“-----结束-----”就代表写卡完成，卡片已经复制好了。
 
@@ -134,7 +133,7 @@ IC卡全称「Integrated Circuit Card」，即「集成电路卡」，带存储�
 
 > 于是楼主做了一些变通，使用CUID卡贴附在手机背面，也算取巧了。。。 🥴
 
-<p><img src="images/22-card-sticker-listing.jpg" alt="" width="208"></p>
+<p><img src="images/22-card-sticker-listing.jpg" alt="" width="240"></p>
 
 > 🤑 🤑 🤑 CUID卡贴一张成本也就在 ¥1.5 ~ 2.0 之间，支持定制图案，效果也不错。建议尽量选直径大一些的，线圈越大识别灵敏度越高。
 
