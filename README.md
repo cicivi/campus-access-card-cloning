@@ -161,7 +161,7 @@ IC卡全称「Integrated Circuit Card」，即「集成电路卡」，带存储�
 
 [<img src="images/external-link.svg" width="14" height="14" alt="" align="absmiddle"> 滚动码的破解方法](https://www.cnblogs.com/strengthen/p/16083954.html)
 
-> **指路该领域的某专业论坛，[<img src="images/external-link.svg" width="14" height="14" alt="" align="absmiddle"> 52梯控论坛](https://52tikong.com/) 👏 👏 👏**
+> **指路该领域的某专业论坛，[<img src="images/external-link.svg" width="14" height="14" alt="" align="absmiddle"> 52梯控论坛](https://52tikong.com/)**
 
 ## 结束语
 
